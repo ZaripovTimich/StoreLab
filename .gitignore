@@ -1,0 +1,25 @@
+gitignore
+# Временные файлы системы
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+
+# Артефакты сборки модулей
+capture/
+**/build
+
+# Google Services (если появятся позже)
+# google-services.json
+
+# Кеш и логи
+.externalNativeBuild
+.cxx
+/captures
